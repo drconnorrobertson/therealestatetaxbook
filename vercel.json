@@ -33,6 +33,56 @@
   "outputDirectory": "dist",
   "redirects": [
     {
+      "source": "/reading-guides/exchange-identification-delivery-proof/",
+      "destination": "/reading-guides/exchange-identification-delivery-proof",
+      "permanent": true
+    },
+    {
+      "source": "/reading-guides/exchange-identification-delivery-proof/index.html",
+      "destination": "/reading-guides/exchange-identification-delivery-proof",
+      "permanent": true
+    },
+    {
+      "source": "/reading-guides/exchange-replacement-title-entity-check/",
+      "destination": "/reading-guides/exchange-replacement-title-entity-check",
+      "permanent": true
+    },
+    {
+      "source": "/reading-guides/exchange-replacement-title-entity-check/index.html",
+      "destination": "/reading-guides/exchange-replacement-title-entity-check",
+      "permanent": true
+    },
+    {
+      "source": "/reading-guides/exchange-intermediary-and-closing-cash-reconciliation/",
+      "destination": "/reading-guides/exchange-intermediary-and-closing-cash-reconciliation",
+      "permanent": true
+    },
+    {
+      "source": "/reading-guides/exchange-intermediary-and-closing-cash-reconciliation/index.html",
+      "destination": "/reading-guides/exchange-intermediary-and-closing-cash-reconciliation",
+      "permanent": true
+    },
+    {
+      "source": "/reading-guides/exchange-non-real-property-purchase-allocation/",
+      "destination": "/reading-guides/exchange-non-real-property-purchase-allocation",
+      "permanent": true
+    },
+    {
+      "source": "/reading-guides/exchange-non-real-property-purchase-allocation/index.html",
+      "destination": "/reading-guides/exchange-non-real-property-purchase-allocation",
+      "permanent": true
+    },
+    {
+      "source": "/reading-guides/exchange-form-8824-preparer-file/",
+      "destination": "/reading-guides/exchange-form-8824-preparer-file",
+      "permanent": true
+    },
+    {
+      "source": "/reading-guides/exchange-form-8824-preparer-file/index.html",
+      "destination": "/reading-guides/exchange-form-8824-preparer-file",
+      "permanent": true
+    },
+    {
       "source": "/blog/depreciation-implementation",
       "destination": "/blog/depreciation-field-guide",
       "permanent": true
@@ -1584,6 +1634,26 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/reading-guides/exchange-identification-delivery-proof",
+      "destination": "/reading-guides/exchange-identification-delivery-proof/index.html"
+    },
+    {
+      "source": "/reading-guides/exchange-replacement-title-entity-check",
+      "destination": "/reading-guides/exchange-replacement-title-entity-check/index.html"
+    },
+    {
+      "source": "/reading-guides/exchange-intermediary-and-closing-cash-reconciliation",
+      "destination": "/reading-guides/exchange-intermediary-and-closing-cash-reconciliation/index.html"
+    },
+    {
+      "source": "/reading-guides/exchange-non-real-property-purchase-allocation",
+      "destination": "/reading-guides/exchange-non-real-property-purchase-allocation/index.html"
+    },
+    {
+      "source": "/reading-guides/exchange-form-8824-preparer-file",
+      "destination": "/reading-guides/exchange-form-8824-preparer-file/index.html"
+    },
     {
       "source": "/",
       "destination": "/index.html"
